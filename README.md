@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://www.yjlt.top"><img src="docs/assets/logo.png" width="120" alt="妖精论坛 Logo"></a>
+  <a href="https://www.yjlt.top"><img src="assets/logo.png" width="120" alt="妖精论坛 Logo"></a>
 </p>
 
 <h1 align="center">妖精论坛 · Fairy Forum</h1>
 
-<p align="center">《罗小黑战记》同人社区论坛：Next.js 16 + Go 全栈，包含会馆、文章、世界频道与消息中心。</p>
+<p align="center">《罗小黑战记》同人社区论坛：Python + Vue 全栈，包含会馆、文章、世界频道与消息中心。</p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY--NC%204.0-6A8C89?style=flat&labelColor=444444" alt="License: CC BY-NC 4.0"></a>
@@ -16,17 +16,17 @@
 
 <p align="center">
   <a href="https://www.yjlt.top">线上站点</a> ·
-  <a href="https://github.com/yoyo-ouo/yj-forum-ouo">GitHub</a> ·
-  <a href="https://github.com/yoyo-ouo/yj-forum-ouo/issues">问题反馈</a>
+  <a href="https://github.com/Catlin-CodeVoyage/forum">GitHub</a> ·
+  <a href="https://github.com/Catlin-CodeVoyage/forum/issues">问题反馈</a>
 </p>
 
 <p align="center">
-  <a href="docs/screenshots/ov2-home-2026-11.png"><img src="docs/screenshots/ov2-home-2026-11.png" width="49%" alt="首页：会馆广场、随机推荐与全站公告"></a>
-  <a href="docs/screenshots/ov2-forum-2026-11.png"><img src="docs/screenshots/ov2-forum-2026-11.png" width="49%" alt="论坛：公共广场与会馆信息流"></a>
+  <a href="assets/screenshots/ov2-home-2026-11.png"><img src="assets/screenshots/ov2-home-2026-11.png" width="49%" alt="首页：会馆广场、随机推荐与全站公告"></a>
+  <a href="assets/screenshots/ov2-forum-2026-11.png"><img src="assets/screenshots/ov2-forum-2026-11.png" width="49%" alt="论坛：公共广场与会馆信息流"></a>
 </p>
 <p align="center">
-  <a href="docs/screenshots/ov2-post-2026-11.png"><img src="docs/screenshots/ov2-post-2026-11.png" width="49%" alt="帖子详情：作者会馆标签、富文本与评论区"></a>
-  <a href="docs/screenshots/ov2-guild-2026-11.png"><img src="docs/screenshots/ov2-guild-2026-11.png" width="49%" alt="会馆页：主题色头图、公告与帖子混排"></a>
+  <a href="assets/screenshots/ov2-post-2026-11.png"><img src="assets/screenshots/ov2-post-2026-11.png" width="49%" alt="帖子详情：作者会馆标签、富文本与评论区"></a>
+  <a href="assets/screenshots/ov2-guild-2026-11.png"><img src="assets/screenshots/ov2-guild-2026-11.png" width="49%" alt="会馆页：主题色头图、公告与帖子混排"></a>
 </p>
 
 <p align="center"><sub>线上站点实拍（2026-11）：首页 / 论坛 / 帖子详情 / 会馆</sub></p>
@@ -51,7 +51,7 @@
 
 妖精论坛是《罗小黑战记》同人社区，尝试还原动画中妖精与人类共存的网络社区：公共广场、会馆、文章、世界频道、消息中心与移动端体验。
 
-**ov2** 已上线：「Next.js 渲染层 + Go 服务层」架构，PostgreSQL 持久化，图片走 S3 兼容媒体服务（可回退本地目录）。
+**mimi3** 已上线：「Vue + Python Flask」架构，PostgreSQL 持久化，图片走 S3 兼容媒体服务（可回退本地目录）。
 
 | 入口 | 地址 |
 |---|---|

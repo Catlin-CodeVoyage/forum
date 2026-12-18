@@ -208,3 +208,6 @@ bench/seed/ids.json
 bench/seed/seed-meta.json
 bench/config/bench.env
 bench/assets/bench.jpg
+
+.agent
+old/
